@@ -17,9 +17,16 @@ Netflix titles dataset (7,787 titles, 12 columns), included as `netflix_titles.c
 - TV-MA and TV-14 are the most common ratings
 - The median movie length is 98 minutes
 
+
 ## Files
 - `netflix_eda.ipynb`: the full analysis
 - `netflix_titles.csv`: the dataset
 
 ## Tools
 Python, pandas, matplotlib, Jupyter Notebook
+
+# Netflix Exploratory Data Analysis
+
+**Intern ID:** CIS921
+**Name:** Shalini Kumawat
+**Project:** 1 - Exploratory Data Analysis 
